@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel",
+  "description": "Strategy, digital product engineering, and operational systems for growing enterprises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
